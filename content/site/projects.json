@@ -22,7 +22,7 @@
       "logoFill": true,
       "iconRow": true,
       "category": "AI & Speech",
-      "role": "Founder & linguistic lead",
+      "role": "Founder & Speech AI Researcher (part-time)",
       "type": "Hausa speech technology",
       "status": "Live (v1.2)",
       "statusColor": "emerald",
@@ -98,11 +98,11 @@
       "status": "Open dataset",
       "statusColor": "blue",
       "showOnHome": false,
-      "homeSummary": "20,628 Robinson (1914) Hausa–English pairs published on Hugging Face (public domain). Murya’s internal lexicon totals 30,729 entries, adding Wiktionary (CC BY-SA) and an authorized subset of Newman (1977) that is not redistributed.",
+      "homeSummary": "20,628 English-to-Hausa records from Robinson (1914, Vol. II) published on Hugging Face (public domain). Murya’s internal lexicon totals 30,729 entries, adding Wiktionary (CC BY-SA) and an authorized subset of Newman (1977) that is not redistributed.",
       "homeLinkLabel": "Dataset",
-      "description": "Robinson 1914 Hausa–English lexicon (20,628 pairs, Public Domain) published on Hugging Face, extended internally to 30,729 dictionary-constrained entries with Wiktionary (CC-BY-SA) and a Prof. Paul Newman (1977) research subset kept unpublished per that permission’s terms.",
+      "description": "Robinson’s English-to-Hausa lexicon (1914, Vol. II; 20,628 records, public domain) published on Hugging Face, extended internally to 30,729 dictionary-constrained entries with Wiktionary (CC-BY-SA) and a Prof. Paul Newman (1977) research subset kept unpublished per that permission’s terms.",
       "highlights": [
-        "20,628 Robinson 1914 pairs published on Hugging Face under public-domain terms",
+        "20,628 English-to-Hausa records from Robinson (1914, Vol. II) published on Hugging Face under public-domain terms",
         "30,729 total entries used for internal lexical grounding (Robinson + Wiktionary + Newman 1977 subset)",
         "Newman (1977) subset is not redistributed"
       ],

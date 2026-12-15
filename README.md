@@ -1,6 +1,6 @@
 # adamu.tech
 
-Personal site for **Adamu Danjuma Abubakar** — Ph.D. candidate and teaching fellow at the University of Alabama. Hausa speech AI, computational linguistics, and African-language infrastructure.
+Personal site for **Adamu Danjuma Abubakar**, a computational linguist and scholar of French and Francophone studies with a Ph.D. in Romance Languages from the University of Alabama. Research includes Hausa speech AI and digital humanities.
 
 **Live:** [https://adamu.tech](https://adamu.tech)
 

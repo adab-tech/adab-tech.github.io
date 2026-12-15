@@ -13,8 +13,8 @@
   "appDescription": "African-language speech technology and computational linguistics.",
   "shareCard": {
     "kicker": "adamu.tech",
-    "title": "Hausa speech technology, open research datasets, and computational linguistics for African languages",
-    "footer": "Ph.D. defended, University of Alabama",
+    "title": "Francophone African literature, Hausa speech technology, and open research datasets",
+    "footer": "Ph.D., University of Alabama",
     "alt": "adamu.tech"
   },
   "profile": {
@@ -23,8 +23,8 @@
     "additionalName": "Danjuma",
     "familyName": "Abubakar",
     "image": "/icon-512.png",
-    "jobTitle": "Teaching Fellow",
-    "employer": { "name": "The University of Alabama", "url": "https://www.ua.edu" },
+    "jobTitle": "Computational linguist and scholar of French and Francophone studies",
+    "employer": { "name": "Murya", "url": "https://murya.ng" },
     "alumni": [
       { "name": "The University of Alabama", "url": "https://www.ua.edu" },
       { "name": "University of Ilorin", "url": "https://www.unilorin.edu.ng" }

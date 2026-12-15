@@ -13,7 +13,7 @@
       "title": "Murya",
       "headline": "Hausa speech synthesis that runs in the browser",
       "summary": "Murya combines Hausa speech synthesis with a searchable lexicon. Its browser runtime can generate speech and look up words without a live connection after the required assets are loaded.",
-      "role": "Founder and linguistic lead",
+      "role": "Founder & Speech AI Researcher (part-time)",
       "media": {
         "kind": "audio",
         "src": "/project-media/murya-asabe.wav",
@@ -25,7 +25,7 @@
       "metrics": [
         { "value": "8", "label": "Voices in the published model" },
         { "value": "22,050 Hz", "label": "Model sample rate" },
-        { "value": "20,628", "label": "Public Robinson Hausa–English pairs" }
+        { "value": "20,628", "label": "Public Robinson English-to-Hausa records" }
       ],
       "sections": [
         {
@@ -38,7 +38,7 @@
         },
         {
           "heading": "What you can verify",
-          "body": "The live app demonstrates speech synthesis and dictionary lookup. The model card documents the weights and training corpus, and the public Robinson dataset provides 20,628 Hausa–English pairs. Live voice conversation uses an optional server connection."
+          "body": "The live app demonstrates speech synthesis and dictionary lookup. The model card documents the weights and training corpus, and the public Robinson dataset provides 20,628 English-to-Hausa records from Vol. II (1914). Live voice conversation uses an optional server connection."
         },
         {
           "heading": "Evaluation and limits",
@@ -48,7 +48,7 @@
       "links": [
         { "label": "Try Murya", "url": "https://app.murya.ng" },
         { "label": "Model card and weights", "url": "https://huggingface.co/adab-tech/murya-piper-hausa-tts" },
-        { "label": "Public Hausa–English lexicon", "url": "https://huggingface.co/datasets/adab-tech/murya-hausa-en-lexicon-robinson1914" },
+        { "label": "Public English-to-Hausa lexicon", "url": "https://huggingface.co/datasets/adab-tech/murya-hausa-en-lexicon-robinson1914" },
         { "label": "Listening study", "url": "https://app.murya.ng/listen" }
       ]
     },

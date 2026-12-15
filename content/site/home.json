@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "title": "Adamu Danjuma Abubakar — Computational Linguist",
-    "description": "Adamu Danjuma Abubakar builds African-language speech technology: Murya for Hausa, open datasets such as Mapping Voices, and computational linguistics.",
-    "shareTitle": "Adamu Danjuma Abubakar — Computational Linguist",
-    "shareDescription": "Hausa speech technology, open research datasets, and computational linguistics for African languages."
+    "title": "Adamu Danjuma Abubakar | Computational Linguistics & Francophone Studies",
+    "description": "Adamu Danjuma Abubakar researches Francophone African literature and builds language technology for African languages, including Murya for Hausa and the Mapping Voices oral-history atlas.",
+    "shareTitle": "Adamu Danjuma Abubakar | Computational Linguistics & Francophone Studies",
+    "shareDescription": "Francophone African literature, Hausa speech technology, and open research datasets."
   },
   "badge": "Computational linguist",
   "name": "Adamu Danjuma Abubakar",
-  "tagline": "I build speech tools for African languages. I founded Murya and lead its Hausa language design.",
-  "intro": "I’m a Teaching Fellow at the University of Alabama, where I defended my Ph.D. in Romance Languages.",
+  "tagline": "I study Francophone African literature and build speech tools for African languages. I founded Murya and lead its Hausa language research part-time.",
+  "intro": "I earned my Ph.D. in Romance Languages at the University of Alabama, where I taught French.",
   "location": "Based in Tuscaloosa, Alabama · Open to relocation worldwide and remote work",
   "email": "contact@adamu.tech",
   "buttons": [

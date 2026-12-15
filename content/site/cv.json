@@ -11,8 +11,8 @@
     "datasets": "Digital scholarship and language technology"
   },
   "name": "Adamu Danjuma Abubakar",
-  "headline": "Computational linguist and scholar of Francophone Africa",
-  "summary": "I study how French and Sango interact in the novels of Central African writer Adrienne Yabouza. My digital humanities work makes multilingual oral-history collections easier to find. At Murya, I lead the linguistic design of a Hausa speech system, from the pitch of a syllable to the words used to address a listener respectfully.",
+  "headline": "Computational linguist and scholar of French and Francophone studies",
+  "summary": "I study how French and Sango interact in the novels of Central African writer Adrienne Yabouza. My digital humanities work makes multilingual oral-history collections easier to find. At Murya, I work part-time and lead the linguistic design of a Hausa speech system, from the pitch of a syllable to the words used to address a listener respectfully.",
   "location": "Based in Tuscaloosa, Alabama · Open to relocation worldwide and remote work",
   "website": "adamu.tech",
   "websiteUrl": "https://adamu.tech",
@@ -20,21 +20,22 @@
   "profiles": [
     { "label": "Google Scholar", "url": "https://scholar.google.com/citations?hl=en&user=08cPiU8AAAAJ", "color": "blue" },
     { "label": "ORCID 0009-0009-4672-4956", "url": "https://orcid.org/0009-0009-4672-4956", "color": "lime" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/adamudanjuma/", "color": "blue" },
     { "label": "Hugging Face", "url": "https://huggingface.co/adab-tech", "color": "amber" }
   ],
   "education": [
-    { "degree": "Ph.D. in Romance Languages", "date": "Defended September 9, 2026 · Conferral scheduled December 11, 2026", "institution": "The University of Alabama · Tuscaloosa, AL", "highlight": true },
+    { "degree": "Ph.D. in Romance Languages", "date": "Conferred December 11, 2026", "institution": "The University of Alabama · Tuscaloosa, AL", "highlight": true },
     { "degree": "Master of Arts (M.A.) in Romance Languages", "date": "2023", "institution": "The University of Alabama · Tuscaloosa, AL", "highlight": false },
     { "degree": "Bachelor of Arts (B.A. Hons) in French", "date": "2019", "institution": "University of Ilorin · Ilorin, Nigeria", "highlight": false }
   ],
   "experience": [
     {
-      "title": "Founder and Linguistic Lead, Murya",
+      "title": "Founder & Speech AI Researcher, Murya (part-time)",
       "dates": "2024–present",
       "featured": true,
       "summary": "Lead the linguistic design and product direction of a Hausa speech platform. Work with engineers on pronunciation, syllable weight, pitch, and respectful forms of address.",
       "bullets": [
-        "Curated and released 20,628 Hausa–English pairs from Robinson’s 1914 dictionary. Secured permission to use Paul Newman’s 1977 dictionary for internal lookup."
+        "Curated and released 20,628 English-to-Hausa records from Robinson’s 1914 dictionary (Vol. II). Secured permission to use Paul Newman’s 1977 dictionary for internal lookup."
       ]
     },
     {
@@ -46,11 +47,11 @@
     },
     {
       "title": "Graduate Researcher and Teaching Fellow, University of Alabama",
-      "dates": "2021–present",
+      "dates": "August 2021–December 2026",
       "featured": false,
-      "summary": "Teach elementary and intermediate French as instructor of record, in person and online. Design curricula and professional French modules.",
+      "summary": "Taught elementary and intermediate French as instructor of record, in person and online. Designed curricula and professional French modules.",
       "bullets": [
-        "Research Central African women’s writing and French–Sango language contact. Study Nana Asma’u bint Fodio’s poetry in Hausa, Fulfulde, and Arabic, including the translation of Ajami texts into French."
+        "Researched Central African women’s writing and French–Sango language contact. Studied Nana Asma’u bint Fodio’s poetry in Hausa, Fulfulde, and Arabic, including the translation of Ajami texts into French."
       ]
     }
   ],
@@ -114,7 +115,7 @@
     {
       "title": "Murya: Hausa speech synthesis and lexicography",
       "year": "2024–present",
-      "meta": "Founder and linguistic lead",
+      "meta": "Founder & Speech AI Researcher (part-time)",
       "description": "The eight-speaker system reads Hausa aloud offline after the model is loaded. Its acoustic tuning targets Standard Kano Hausa. An ongoing blind listening study asks listeners to rate how natural the voices sound.",
       "links": [
         { "label": "Speech demo", "url": "https://app.murya.ng/" },
