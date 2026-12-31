@@ -8,7 +8,12 @@
     "experience": "Professional experience",
     "languages": "Languages",
     "publications": "Publications, presentations and writing",
-    "datasets": "Digital scholarship, technology and research projects"
+    "datasets": "Digital scholarship, technology and research projects",
+    "research": "Research interests",
+    "teaching": "Teaching and pedagogy",
+    "skills": "Technical and research skills",
+    "awards": "Awards and recognition",
+    "service": "Academic service and leadership"
   },
   "name": "Adamu Danjuma Abubakar",
   "headline": "Language · Artificial Intelligence · Literature · Digital Scholarship | Researcher · Computational Linguist · AI Founder · Writer",
@@ -326,6 +331,105 @@
           "url": "https://globalopportunities.app"
         }
       ]
+    }
+  ],
+  "researchInterests": [
+    "Francophone African and Central African literature; women’s writing and literary production in the Central African Republic",
+    "Postcolonial, feminist and trauma-informed literary studies; gender, identity, resilience, conflict and cultural memory",
+    "Multilingualism, language contact and Sango–French literary expression",
+    "Low-resource language technology, Hausa speech synthesis, computational linguistics and human evaluation of AI",
+    "Digital humanities, oral history, voice archives, literary mapping and culturally grounded data practices",
+    "Translation, language pedagogy and the relationship between AI, knowledge production and linguistic justice"
+  ],
+  "teaching": [
+    {
+      "title": "French Language Instruction",
+      "institution": "The University of Alabama",
+      "dates": "2021–2026",
+      "summary": "Instructor of record for elementary and intermediate French (FR 101–102), teaching in in-person and online formats.",
+      "bullets": [
+        "Designed lessons, assessments, Canvas activities and online language-lab exercises.",
+        "Used communicative, student-centered and scaffolded approaches to language learning.",
+        "Integrated authentic Francophone media, translation practice and critical evaluation of machine translation.",
+        "Developed activities that treat students as language investigators, attentive to register, cultural nuance and context."
+      ]
+    },
+    {
+      "title": "Teaching interests",
+      "institution": "World literature, humanities and interdisciplinary language education",
+      "dates": "",
+      "summary": "Prepared to teach across French and Francophone literature, comparative and world literature, literature in translation, African literary histories, gender and postcolonial studies, and the intersections of literature, media and technology.",
+      "bullets": []
+    }
+  ],
+  "technicalSkills": [
+    {
+      "category": "Languages and linguistic analysis",
+      "items": [
+        "Hausa, French, Fulfulde, English, Arabic, Sango, Yoruba and Nigerian Pidgin",
+        "Phonetics, phonology, IPA, orthography, prosody and language variation",
+        "Translation, multilingual annotation, linguistic quality evaluation and text normalization"
+      ]
+    },
+    {
+      "category": "AI and language technology",
+      "items": [
+        "Speech AI and text-to-speech research",
+        "Human-in-the-loop evaluation of multilingual language models",
+        "Prompt design, response ranking, error analysis and dataset curation",
+        "Low-resource language data documentation and model evaluation"
+      ]
+    },
+    {
+      "category": "Digital humanities and research",
+      "items": [
+        "GIS and literary mapping",
+        "Oral-history and voice-archive documentation",
+        "Qualitative analysis, corpus exploration and digital text analysis",
+        "ATLAS.ti, Voyant Tools and Praat"
+      ]
+    },
+    {
+      "category": "Development and research tools",
+      "items": [
+        "GitHub, Hugging Face and VS Code",
+        "Python, JavaScript, HTML and Tailwind CSS (working knowledge)",
+        "Microsoft Foundry and open-source model workflows"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Levitetz Seed Grant Prize",
+      "organization": "University of Alabama",
+      "date": "",
+      "description": "Recognition and seed support for an AI and technology startup."
+    }
+  ],
+  "service": [
+    {
+      "title": "Program Manager",
+      "organization": "Imodoye Writers’ Residency",
+      "dates": "2020–2021",
+      "description": "Coordinated literary residency programming and supported writers’ development."
+    },
+    {
+      "title": "Team Lead",
+      "organization": "Kwara Book and Arts Festival",
+      "dates": "2022",
+      "description": "Led program coordination for a literary and arts festival."
+    },
+    {
+      "title": "Conference Team",
+      "organization": "11th International Women in French Conference",
+      "dates": "2024",
+      "description": "Contributed to conference program and registration coordination."
+    },
+    {
+      "title": "Organizer and Host",
+      "organization": "University of Alabama departmental programming",
+      "dates": "2026",
+      "description": "Organized and hosted departmental programming."
     }
   ]
 }
