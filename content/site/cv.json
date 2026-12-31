@@ -76,11 +76,12 @@
       "featured": true,
       "summary": "Founded and lead the linguistic design and product direction of a Hausa-focused speech and language technology initiative.",
       "bullets": [
+        "Lead linguistic design and product development for a Hausa speech technology initiative.",
+        "Fine-tuned an eight-speaker Hausa text-to-speech model on recordings from Google's WAXAL corpus; the model can run offline once loaded.",
         "Work on Hausa pronunciation, syllable weight, pitch, prosody, orthographic conventions and respectful forms of address.",
         "Bring native-speaker linguistic judgment into speech technology development and evaluation; develop human-in-the-loop approaches to speech correction and text normalization.",
         "Curated and released 20,628 English-to-Hausa records derived from Robinson's 1914 dictionary, Volume II.",
-        "Document language resources, data provenance, licensing, language coverage and limitations.",
-        "Support research into Hausa speech synthesis and the evaluation of naturalness and intelligibility."
+        "Document language resources, data provenance, licensing, language coverage and limitations."
       ]
     },
     {
@@ -238,6 +239,11 @@
           "title": "The Role of Zola and Naturalism in Workers' Protest, Combat, and the Quest for Social Justice",
           "venue": "30th AIZEN Conference, University of Alabama, March 2022.",
           "href": "https://mlc.ua.edu/french/files/2022/03/AIZEN.pdf#page=4"
+        },
+        {
+          "title": "Research presentations at Harvard University and the University of North Carolina at Chapel Hill",
+          "venue": "Selected invited and scholarly presentations; titles and dates available on request.",
+          "href": ""
         }
       ]
     },
@@ -246,7 +252,7 @@
       "items": [
         {
           "title": "The Emergence of Women's Voices in Contemporary Central African Literature: A Study of Adrienne Yabouza's Novels",
-          "venue": "PhD dissertation, University of Alabama, 2026. Includes an exclusive interview with novelist Adrienne Yabouza.",
+          "venue": "PhD dissertation, University of Alabama, 2026. Includes an exclusive interview with novelist Adrienne Yabouza. Being adapted into a monograph.",
           "href": ""
         }
       ]
@@ -297,7 +303,7 @@
       "title": "Murya: Hausa Speech Technology & Lexicography",
       "year": "2024–Present",
       "meta": "Founder & Speech AI Researcher · Part-time",
-      "description": "A Hausa-focused speech and language technology initiative combining speech synthesis research, linguistic design, lexicographic resources and native-speaker evaluation. Work includes pronunciation, prosody, orthographic conventions, language variation and human-in-the-loop correction. The public lexicon contains 20,628 records derived from Robinson's 1914 English–Hausa dictionary, Volume II.",
+      "description": "A Hausa-focused speech and language technology initiative combining speech synthesis research, linguistic design, lexicographic resources and native-speaker evaluation. I lead linguistic design and product development. The work includes fine-tuning an eight-speaker Hausa text-to-speech model on recordings from Google's WAXAL corpus; once loaded, the model runs offline. Research and evaluation address pronunciation, prosody, orthographic conventions, language variation and human-in-the-loop correction. The public lexicon contains 20,628 records derived from Robinson's 1914 English–Hausa dictionary, Volume II.",
       "links": [
         {
           "label": "Speech demo",
