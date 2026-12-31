@@ -45,6 +45,27 @@ export default function AcademicCVPage() {
             {CV.summary && <p className="cv-summary"><InlineText text={CV.summary} /></p>}
           </header>
 
+          {CV.researchInterests?.length ? (
+            <section>
+              <h2>{headings?.research?.trim() || 'Research interests'}</h2>
+              <ul className="cv-bullets">{CV.researchInterests.map((item) => <li key={item}><InlineText text={item} /></li>)}</ul>
+            </section>
+          ) : null}
+
+          {CV.teaching?.length ? (
+            <section>
+              <h2>{headings?.teaching?.trim() || 'Teaching and pedagogy'}</h2>
+              {CV.teaching.map((item) => (
+                <div className="cv-entry" key={item.title}>
+                  <div className="cv-entry-line"><h3>{item.title}</h3><span className="cv-date">{item.dates}</span></div>
+                  <p className="cv-detail">{item.institution}</p>
+                  {item.summary && <p><InlineText text={item.summary} /></p>}
+                  {item.bullets.length > 0 && <ul className="cv-bullets">{item.bullets.map((bullet, index) => <li key={index}><InlineText text={bullet} /></li>)}</ul>}
+                </div>
+              ))}
+            </section>
+          ) : null}
+
           {CV.education.length > 0 && (
             <section>
               <h2>{headings?.education?.trim() || 'Education'}</h2>
@@ -122,6 +143,43 @@ export default function AcademicCVPage() {
               )}
             </section>
           )}
+
+          {CV.technicalSkills?.length ? (
+            <section>
+              <h2>{headings?.skills?.trim() || 'Technical and research skills'}</h2>
+              {CV.technicalSkills.map((group) => (
+                <div className="cv-entry" key={group.category}>
+                  <h3>{group.category}</h3>
+                  <p><InlineText text={group.items.join(' · ')} /></p>
+                </div>
+              ))}
+            </section>
+          ) : null}
+
+          {CV.awards?.length ? (
+            <section>
+              <h2>{headings?.awards?.trim() || 'Awards and recognition'}</h2>
+              {CV.awards.map((item) => (
+                <div className="cv-entry" key={item.title}>
+                  <div className="cv-entry-line"><h3>{item.title}</h3><span className="cv-date">{item.date}</span></div>
+                  <p className="cv-detail">{item.organization}</p>
+                  {item.description && <p><InlineText text={item.description} /></p>}
+                </div>
+              ))}
+            </section>
+          ) : null}
+
+          {CV.service?.length ? (
+            <section>
+              <h2>{headings?.service?.trim() || 'Academic service and leadership'}</h2>
+              {CV.service.map((item) => (
+                <div className="cv-entry" key={item.title + item.organization}>
+                  <div className="cv-entry-line"><h3>{item.title} — {item.organization}</h3><span className="cv-date">{item.dates}</span></div>
+                  {item.description && <p><InlineText text={item.description} /></p>}
+                </div>
+              ))}
+            </section>
+          ) : null}
 
           {CV.languages.length > 0 && (
             <section>
