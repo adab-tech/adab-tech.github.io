@@ -1,126 +1,330 @@
 {
   "metadata": {
-    "title": "CV",
-    "description": "Adamu Danjuma Abubakar’s CV covers Francophone African literature, digital humanities, Hausa speech technology, multilingual AI evaluation, and French teaching."
+    "title": "Curriculum Vitae",
+    "description": "Adamu Danjuma Abubakar — researcher, computational linguist, language technologist, writer and founder working across multilingual AI, Francophone African literature and digital scholarship."
   },
   "sectionHeadings": {
     "education": "Education",
-    "experience": "Research, teaching, and professional experience",
+    "experience": "Professional experience",
     "languages": "Languages",
-    "publications": "Publications and conference work",
-    "datasets": "Digital scholarship and language technology"
+    "publications": "Publications, presentations and writing",
+    "datasets": "Digital scholarship, technology and research projects"
   },
   "name": "Adamu Danjuma Abubakar",
-  "headline": "Computational linguist and scholar of French and Francophone studies",
-  "summary": "I study how French and Sango interact in the novels of Central African writer Adrienne Yabouza. My digital humanities work makes multilingual oral-history collections easier to find. At Murya, I work part-time and lead the linguistic design of a Hausa speech system, from the pitch of a syllable to the words used to address a listener respectfully.",
-  "location": "Based in Tuscaloosa, Alabama · Open to relocation worldwide and remote work",
+  "headline": "Language · Artificial Intelligence · Literature · Digital Scholarship | Researcher · Computational Linguist · AI Founder · Writer",
+  "summary": "I am an interdisciplinary researcher, computational linguist, language technologist and writer working at the intersection of language, literature, artificial intelligence and digital scholarship. I hold a PhD in Romance Languages from the University of Alabama, where my doctoral research examined women's voices in contemporary Central African literature through the novels of Adrienne Yabouza. Alongside my academic work, I founded Murya, a Hausa speech technology initiative, and created Mapping Voices, an open atlas of oral-history and voice-testimony collections. Across these projects, I explore how research and technology can take linguistic diversity, cultural knowledge and human experience seriously.",
+  "location": "United States · Open to remote collaboration and international opportunities",
   "website": "adamu.tech",
   "websiteUrl": "https://adamu.tech",
   "email": "contact@adamu.tech",
   "profiles": [
-    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?hl=en&user=08cPiU8AAAAJ", "color": "blue" },
-    { "label": "ORCID 0009-0009-4672-4956", "url": "https://orcid.org/0009-0009-4672-4956", "color": "lime" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/adamudanjuma/", "color": "blue" },
-    { "label": "Hugging Face", "url": "https://huggingface.co/adab-tech", "color": "amber" }
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?hl=en&user=08cPiU8AAAAJ",
+      "color": "blue"
+    },
+    {
+      "label": "ORCID 0009-0009-4672-4956",
+      "url": "https://orcid.org/0009-0009-4672-4956",
+      "color": "lime"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/adamudanjuma/",
+      "color": "blue"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/adab-tech",
+      "color": "zinc"
+    },
+    {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/adab-tech",
+      "color": "amber"
+    }
   ],
   "education": [
-    { "degree": "Ph.D. in Romance Languages", "date": "Conferred December 11, 2026", "institution": "The University of Alabama · Tuscaloosa, AL", "highlight": true },
-    { "degree": "Master of Arts (M.A.) in Romance Languages", "date": "2023", "institution": "The University of Alabama · Tuscaloosa, AL", "highlight": false },
-    { "degree": "Bachelor of Arts (B.A. Hons) in French", "date": "2019", "institution": "University of Ilorin · Ilorin, Nigeria", "highlight": false }
+    {
+      "degree": "PhD in Romance Languages — French Literature",
+      "date": "Conferred December 11, 2026",
+      "institution": "The University of Alabama · Tuscaloosa, Alabama",
+      "highlight": true
+    },
+    {
+      "degree": "Master of Arts in Romance Languages — French Literature and Culture",
+      "date": "2023",
+      "institution": "The University of Alabama · Tuscaloosa, Alabama",
+      "highlight": false
+    },
+    {
+      "degree": "Bachelor of Arts (Honours) in French",
+      "date": "2019",
+      "institution": "University of Ilorin · Ilorin, Nigeria",
+      "highlight": false
+    }
   ],
   "experience": [
     {
-      "title": "Founder & Speech AI Researcher, Murya (part-time)",
-      "dates": "2024–present",
+      "title": "Founder & Speech AI Researcher — Murya (part-time)",
+      "dates": "2024–Present",
       "featured": true,
-      "summary": "Lead the linguistic design and product direction of a Hausa speech platform. Work with engineers on pronunciation, syllable weight, pitch, and respectful forms of address.",
+      "summary": "Founded and lead the linguistic design and product direction of a Hausa-focused speech and language technology initiative.",
       "bullets": [
-        "Curated and released 20,628 English-to-Hausa records from Robinson’s 1914 dictionary (Vol. II). Secured permission to use Paul Newman’s 1977 dictionary for internal lookup."
+        "Work on Hausa pronunciation, syllable weight, pitch, prosody, orthographic conventions and respectful forms of address.",
+        "Bring native-speaker linguistic judgment into speech technology development and evaluation; develop human-in-the-loop approaches to speech correction and text normalization.",
+        "Curated and released 20,628 English-to-Hausa records derived from Robinson's 1914 dictionary, Volume II.",
+        "Document language resources, data provenance, licensing, language coverage and limitations.",
+        "Support research into Hausa speech synthesis and the evaluation of naturalness and intelligibility."
       ]
     },
     {
-      "title": "AI Linguistic Specialist, contract",
-      "dates": "2023–present",
+      "title": "AI Linguistic Specialist — Independent / Contract",
+      "dates": "2023–Present",
       "featured": false,
-      "summary": "Evaluate multilingual language models in low-resource African languages. Rank competing responses, review their cultural appropriateness, and test model behavior through red-teaming.",
+      "summary": "Evaluate multilingual language-model outputs, particularly in low-resource African languages.",
+      "bullets": [
+        "Compare and rank model responses for linguistic accuracy, fluency, meaning preservation, contextual appropriateness and cultural nuance.",
+        "Identify errors involving dialect, orthography, pragmatics and contextual interpretation.",
+        "Test model behavior and document limitations of automated evaluation; apply human judgment where conventional metrics may miss important linguistic distinctions."
+      ]
+    },
+    {
+      "title": "Graduate Researcher & Teaching Fellow — University of Alabama",
+      "dates": "August 2021–December 2026",
+      "featured": false,
+      "summary": "Conducted doctoral research in Francophone African literature and taught French as Instructor of Record.",
+      "bullets": [
+        "Researched contemporary Central African women's writing, gender, identity, resilience, cultural memory and French–Sango language contact.",
+        "Integrated literary analysis with media, popular culture, social-science research and reports from international organizations.",
+        "Taught elementary and intermediate French in person and online; designed curricula, assessments and professional French modules.",
+        "Incorporated authentic media, translation exercises and critical machine-translation activities into language teaching.",
+        "Studied Nana Asma'u bint Fodio's poetry in Hausa, Fulfulde and Arabic, including the translation and preservation of Ajami texts."
+      ]
+    },
+    {
+      "title": "Program Manager — Imodoye Writers' Residency",
+      "dates": "2020–2021",
+      "featured": false,
+      "summary": "Coordinated literary residency programming and supported writers' development.",
       "bullets": []
     },
     {
-      "title": "Graduate Researcher and Teaching Fellow, University of Alabama",
-      "dates": "August 2021–December 2026",
+      "title": "Team Lead — Kwara Book and Arts Festival",
+      "dates": "2022",
       "featured": false,
-      "summary": "Taught elementary and intermediate French as instructor of record, in person and online. Designed curricula and professional French modules.",
-      "bullets": [
-        "Researched Central African women’s writing and French–Sango language contact. Studied Nana Asma’u bint Fodio’s poetry in Hausa, Fulfulde, and Arabic, including the translation of Ajami texts into French."
-      ]
+      "summary": "Led program coordination for a literary and arts festival.",
+      "bullets": []
+    },
+    {
+      "title": "Conference Team — 11th International Women in French Conference",
+      "dates": "2024",
+      "featured": false,
+      "summary": "Contributed to conference program and registration coordination.",
+      "bullets": []
+    },
+    {
+      "title": "Organizer & Host — University of Alabama Departmental Programming",
+      "dates": "2026",
+      "featured": false,
+      "summary": "Organized and hosted departmental programming.",
+      "bullets": []
     }
   ],
   "languages": [
-    { "name": "Hausa", "level": "Native", "note": "First language" },
-    { "name": "English", "level": "Near-native", "note": "Primary academic and professional working language" },
-    { "name": "French", "level": "Full professional", "note": "B.A. French (University of Ilorin) · M.A. Romance Languages (University of Alabama)" },
-    { "name": "Fulfulde (Fula)", "level": "Full professional", "note": "" },
-    { "name": "Nigerian Pidgin", "level": "Advanced", "note": "" },
-    { "name": "Arabic", "level": "Advanced (working)", "note": "Classical Arabic" },
-    { "name": "Sango", "level": "Fluent", "note": "" },
-    { "name": "Yoruba", "level": "Professional working", "note": "" },
-    { "name": "Spanish", "level": "Basic working", "note": "Reading" },
-    { "name": "German", "level": "Basic working", "note": "Reading" }
+    {
+      "name": "Hausa",
+      "level": "Native",
+      "note": "First language"
+    },
+    {
+      "name": "English",
+      "level": "Near-native",
+      "note": "Primary academic and professional working language"
+    },
+    {
+      "name": "French",
+      "level": "Full professional",
+      "note": "B.A. French; M.A. Romance Languages"
+    },
+    {
+      "name": "Fulfulde (Fula)",
+      "level": "Full professional",
+      "note": ""
+    },
+    {
+      "name": "Nigerian Pidgin",
+      "level": "Advanced",
+      "note": ""
+    },
+    {
+      "name": "Arabic",
+      "level": "Advanced working",
+      "note": "Classical Arabic"
+    },
+    {
+      "name": "Sango",
+      "level": "Fluent",
+      "note": ""
+    },
+    {
+      "name": "Yoruba",
+      "level": "Professional working",
+      "note": ""
+    },
+    {
+      "name": "Spanish",
+      "level": "Basic working",
+      "note": "Reading"
+    },
+    {
+      "name": "German",
+      "level": "Basic working",
+      "note": "Reading"
+    }
   ],
   "scholarUrl": "https://scholar.google.com/citations?hl=en&user=08cPiU8AAAAJ",
   "scholarLabel": "Google Scholar Profile",
   "publicationGroups": [
     {
-      "heading": "Preprint",
+      "heading": "Preprint and research writing",
       "items": [
-        { "title": "Humanities Perspectives on Agentic AI: Cultural Knowledge, Postcolonial Epistemologies, and a Framework for Governance", "venue": "Pre-print (2026) · adamu.tech", "href": "/papers/agentic-ai/" }
+        {
+          "title": "Humanities Perspectives on Agentic AI: Cultural Knowledge, Postcolonial Epistemologies, and a Framework for Governance",
+          "venue": "Preprint (2026) · adamu.tech",
+          "href": "/papers/agentic-ai/"
+        }
       ]
     },
     {
-      "heading": "Book reviews",
+      "heading": "Published book reviews",
       "items": [
-        { "title": "Pathos and Power: Interdisciplinary Perspectives on Widowhood in Africa, Past and Present", "venue": "Review of the volume edited by Joanna Davidson and Benjamin N. Lawrance. African Studies Review (2026), pp. 1–2.", "href": "https://doi.org/10.1017/asr.2026.10236" },
-        { "title": "Gender in French Banlieue Cinema: Intersectional Perspectives", "venue": "Women in French Studies 33 (1), pp. 221–223 (2025) · Review of Caporale, Mouflard & Zanzana", "href": "" },
-        { "title": "Je pars by Diary Sow", "venue": "Women in French Studies 31 (1), pp. 174–176 (2023) · Review of Diary Sow (2021)", "href": "" }
+        {
+          "title": "Pathos and Power: Interdisciplinary Perspectives on Widowhood in Africa, Past and Present",
+          "venue": "Review of the volume edited by Joanna Davidson and Benjamin N. Lawrance. African Studies Review (2026), pp. 1–2.",
+          "href": "https://doi.org/10.1017/asr.2026.10236"
+        },
+        {
+          "title": "Gender in French Banlieue Cinema: Intersectional Perspectives",
+          "venue": "Women in French Studies 33, no. 1 (2025), pp. 221–223.",
+          "href": ""
+        },
+        {
+          "title": "Je pars by Diary Sow",
+          "venue": "Women in French Studies 31, no. 1 (2023), pp. 174–176.",
+          "href": ""
+        }
       ]
     },
     {
-      "heading": "Selected conference work",
+      "heading": "Selected conference presentations",
       "items": [
-        { "title": "Immigration et Décolonisation du Français chez Beyala, Diome, Yabouza et Sow Fall", "venue": "12th International Women in French Conference, James Madison University, May 2026.", "href": "https://www.jmu.edu/languages/events/women-in-french-conference/_files/wif2026programjmu.pdf" },
-        { "title": "Reviving Nana Asma’u Bint Fodio’s Legacy: Translating and Preserving the Voice of a Poetess", "venue": "Conference abstract, World Poetry Today: Production, Translation, Reception, Tartu, October 2025, p. 20.", "href": "https://sisu.ut.ee/wp-content/uploads/sites/688/World-Poetry-Today_Book-of-Abstracts.pdf#page=20" },
-        { "title": "The Role of Zola and Naturalism in Workers’ Protest, Combat, and the Quest for Social Justice", "venue": "30th AIZEN conference, University of Alabama, March 2022.", "href": "https://mlc.ua.edu/french/files/2022/03/AIZEN.pdf#page=4" }
+        {
+          "title": "Immigration et Décolonisation du Français chez Beyala, Diome, Yabouza et Sow Fall",
+          "venue": "12th International Women in French Conference, James Madison University, May 2026.",
+          "href": "https://www.jmu.edu/languages/events/women-in-french-conference/_files/wif2026programjmu.pdf"
+        },
+        {
+          "title": "Reviving Nana Asma'u Bint Fodio's Legacy: Translating and Preserving the Voice of a Poetess",
+          "venue": "World Poetry Today: Production, Translation, Reception, Tartu, Estonia, October 2025.",
+          "href": "https://sisu.ut.ee/wp-content/uploads/sites/688/World-Poetry-Today_Book-of-Abstracts.pdf#page=20"
+        },
+        {
+          "title": "The Role of Zola and Naturalism in Workers' Protest, Combat, and the Quest for Social Justice",
+          "venue": "30th AIZEN Conference, University of Alabama, March 2022.",
+          "href": "https://mlc.ua.edu/french/files/2022/03/AIZEN.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "heading": "Doctoral research",
+      "items": [
+        {
+          "title": "The Emergence of Women's Voices in Contemporary Central African Literature: A Study of Adrienne Yabouza's Novels",
+          "venue": "PhD dissertation, University of Alabama, 2026.",
+          "href": ""
+        }
       ]
     },
     {
       "heading": "Creative writing",
       "items": [
-        { "title": "This too shall pass", "venue": "Essay (2024)", "href": "" },
-        { "title": "Nature's Hymn", "venue": "Creative writing (2023)", "href": "" },
-        { "title": "Les Larmes d'une Plume Esseulée", "venue": "Collection, in French (2020)", "href": "" }
+        {
+          "title": "This Too Shall Pass",
+          "venue": "Essay (2024).",
+          "href": ""
+        },
+        {
+          "title": "Nature's Hymn",
+          "venue": "Creative writing (2023).",
+          "href": ""
+        },
+        {
+          "title": "Les Larmes d'une Plume Esseulée",
+          "venue": "French-language collection (2020).",
+          "href": ""
+        }
       ]
     }
   ],
   "datasets": [
     {
       "title": "Mapping Voices: An Open Atlas of Oral-History and Voice-Testimony Collections",
-      "year": "2026",
-      "meta": "Dataset (v0.4.0) · Zenodo · CC BY 4.0 · Creator & curator · [doi:10.5281/zenodo.22996478](https://doi.org/10.5281/zenodo.22996478)",
-      "description": "Created a searchable atlas of 221 oral-history and voice-testimony collections across 120 countries and territories. The dataset records 125 languages and links each collection to its holding institution. Published the data, classification methods, and revision history for reuse.",
+      "year": "2026–Present",
+      "meta": "Creator & curator · Dataset v0.4.0 · Zenodo · CC BY 4.0 · DOI: 10.5281/zenodo.22996478",
+      "description": "An open research atlas documenting 221 oral-history and voice-testimony collections across 120 countries and territories and 125 languages. The dataset uses structured geographic, linguistic, thematic and temporal metadata and links collections to holding institutions.",
       "links": [
-        { "label": "Live atlas", "url": "https://adamu.tech/mapping/" },
-        { "label": "Source & methodology", "url": "https://github.com/adab-tech/mapping" }
+        {
+          "label": "Live atlas",
+          "url": "https://adamu.tech/mapping/"
+        },
+        {
+          "label": "Source & methodology",
+          "url": "https://github.com/adab-tech/mapping"
+        },
+        {
+          "label": "Zenodo record",
+          "url": "https://doi.org/10.5281/zenodo.22996478"
+        }
       ]
     },
     {
-      "title": "Murya: Hausa speech synthesis and lexicography",
-      "year": "2024–present",
-      "meta": "Founder & Speech AI Researcher (part-time)",
-      "description": "The eight-speaker system reads Hausa aloud offline after the model is loaded. Its acoustic tuning targets Standard Kano Hausa. An ongoing blind listening study asks listeners to rate how natural the voices sound.",
+      "title": "Murya: Hausa Speech Technology & Lexicography",
+      "year": "2024–Present",
+      "meta": "Founder & Speech AI Researcher · Part-time",
+      "description": "A Hausa-focused speech and language technology initiative combining speech synthesis research, linguistic design, lexicographic resources and native-speaker evaluation. Work includes pronunciation, prosody, orthographic conventions, language variation and human-in-the-loop correction. The public lexicon contains 20,628 records derived from Robinson's 1914 English–Hausa dictionary, Volume II.",
       "links": [
-        { "label": "Speech demo", "url": "https://app.murya.ng/" },
-        { "label": "Model card", "url": "https://huggingface.co/adab-tech/murya-piper-hausa-tts" },
-        { "label": "Public lexicon", "url": "https://huggingface.co/datasets/adab-tech/murya-hausa-en-lexicon-robinson1914" }
+        {
+          "label": "Speech demo",
+          "url": "https://app.murya.ng/"
+        },
+        {
+          "label": "Hausa speech model",
+          "url": "https://huggingface.co/adab-tech/murya-piper-hausa-tts"
+        },
+        {
+          "label": "Public lexicon",
+          "url": "https://huggingface.co/datasets/adab-tech/murya-hausa-en-lexicon-robinson1914"
+        }
+      ]
+    },
+    {
+      "title": "Mapping Voices, Shaping Stories: Women's Writing and Literary Production of the Central African Republic",
+      "year": "2025–Present",
+      "meta": "Digital humanities research project",
+      "description": "A mapping and documentation initiative focused on women writers and literary production in the Central African Republic, making literary histories, writers and cultural production more visible.",
+      "links": []
+    },
+    {
+      "title": "Global Opportunities Platform",
+      "year": "Ongoing",
+      "meta": "Founder / Project Development",
+      "description": "A digital initiative focused on making educational, professional and international opportunities easier to discover and navigate, with attention to content organization, authenticity, moderation and responsible access to opportunity information.",
+      "links": [
+        {
+          "label": "Platform",
+          "url": "https://globalopportunities.app"
+        }
       ]
     }
   ]
