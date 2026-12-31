@@ -157,6 +157,20 @@ def create_cv(cv):
     links(contact)
     body(cv.get("summary"))
 
+    if cv.get("researchInterests"):
+        heading("research", "Research interests")
+        for item in cv["researchInterests"]:
+            body("•  " + item, "CV bullet")
+
+    if cv.get("teaching"):
+        heading("teaching", "Teaching and pedagogy")
+        for item in cv["teaching"]:
+            entry(item["title"], item.get("dates", ""))
+            body(item.get("institution"), "CV detail")
+            body(item.get("summary"))
+            for bullet in item.get("bullets", []):
+                body("•  " + bullet, "CV bullet")
+
     if cv["education"]:
         heading("education", "Education")
         for item in cv["education"]:
@@ -193,6 +207,25 @@ def create_cv(cv):
                     p.add_run("  ·  " + item["venue"])
         if cv.get("scholarUrl") and all(p["url"] != cv["scholarUrl"] for p in cv["profiles"]):
             links([(cv.get("scholarLabel") or "Google Scholar", cv["scholarUrl"])])
+
+    if cv.get("technicalSkills"):
+        heading("skills", "Technical and research skills")
+        for group in cv["technicalSkills"]:
+            entry(group["category"])
+            body(" · ".join(group.get("items", [])))
+
+    if cv.get("awards"):
+        heading("awards", "Awards and recognition")
+        for item in cv["awards"]:
+            entry(item["title"], item.get("date", ""))
+            body(item.get("organization"), "CV detail")
+            body(item.get("description"))
+
+    if cv.get("service"):
+        heading("service", "Academic service and leadership")
+        for item in cv["service"]:
+            entry(item["title"] + " — " + item["organization"], item.get("dates", ""))
+            body(item.get("description"))
 
     if cv["languages"]:
         heading("languages", "Languages")
