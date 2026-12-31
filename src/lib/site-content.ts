@@ -95,6 +95,11 @@ export interface CvContent {
     languages?: string
     publications?: string
     datasets?: string
+    research?: string
+    teaching?: string
+    skills?: string
+    awards?: string
+    service?: string
   }
   name: string
   headline: string
@@ -111,6 +116,11 @@ export interface CvContent {
   scholarLabel?: string
   publicationGroups: { heading: string; items: { title: string; venue: string; href: string }[] }[]
   datasets: { title: string; year: string; meta: string; description: string; links: { label: string; url: string }[] }[]
+  researchInterests?: string[]
+  teaching?: { title: string; institution: string; dates: string; summary: string; bullets: string[] }[]
+  technicalSkills?: { category: string; items: string[] }[]
+  awards?: { title: string; organization: string; date: string; description: string }[]
+  service?: { title: string; organization: string; dates: string; description: string }[]
 }
 
 export const HOME = homeJson as HomeContent
@@ -208,6 +218,10 @@ export function validateCv(d: CvContent): string[] {
   checkOptionalText(problems, 'CV profile', d.summary)
   checkOptionalTextGroup(problems, 'CV section headings', d.sectionHeadings, ['education', 'experience', 'languages', 'publications', 'datasets'])
   checkOptionalText(problems, 'Google Scholar link text', d.scholarLabel)
+  checkOptionalTextGroup(problems, 'CV section headings', d.sectionHeadings, ['education', 'experience', 'languages', 'publications', 'datasets', 'research', 'teaching', 'skills', 'awards', 'service'])
+  for (const key of ['researchInterests', 'teaching', 'technicalSkills', 'awards', 'service'] as const) {
+    if (d[key] !== undefined && !isList(d[key])) problems.push(`${key} must be a list`)
+  }
   if (d.websiteUrl !== undefined) checkLink(problems, 'CV website link', d.websiteUrl)
   if (!d.name) problems.push('Add a name')
   for (const key of ['profiles', 'education', 'experience', 'languages', 'publicationGroups', 'datasets'] as const) {
