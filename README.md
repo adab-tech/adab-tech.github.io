@@ -1,6 +1,6 @@
 # adamu.tech
 
-Personal site for **Adamu Abubakar**, a computational linguist and scholar of French and Francophone studies with a Ph.D. in Romance Languages from the University of Alabama. Research includes Hausa speech AI and digital humanities.
+Personal site for **Adamu Abubakar**, a computational linguist and scholar of French and Francophone studies who earned a Ph.D. in Romance Languages from the University of Alabama in December 2026. Research includes Hausa speech AI and digital humanities.
 
 **Live:** [https://adamu.tech](https://adamu.tech)
 
