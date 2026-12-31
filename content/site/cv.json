@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Curriculum Vitae",
-    "description": "Adamu Danjuma Abubakar — researcher, computational linguist, language technologist, writer and founder working across multilingual AI, Francophone African literature and digital scholarship."
+    "description": "Adamu Danjuma Abubakar — researcher and language-technology builder working across multilingual AI, Francophone African literature and digital scholarship."
   },
   "sectionHeadings": {
     "education": "Education",
@@ -13,11 +13,11 @@
     "teaching": "Teaching and pedagogy",
     "skills": "Technical and research skills",
     "awards": "Awards and recognition",
-    "service": "Academic service and leadership"
+    "service": "Service, organizing and community engagement"
   },
   "name": "Adamu Danjuma Abubakar",
-  "headline": "Language · Artificial Intelligence · Literature · Digital Scholarship | Researcher · Computational Linguist · AI Founder · Writer",
-  "summary": "I am an interdisciplinary researcher, computational linguist, language technologist and writer working at the intersection of language, literature, artificial intelligence and digital scholarship. I hold a PhD in Romance Languages from the University of Alabama, where my doctoral research examined women's voices in contemporary Central African literature through the novels of Adrienne Yabouza. Alongside my academic work, I founded Murya, a Hausa speech technology initiative, and created Mapping Voices, an open atlas of oral-history and voice-testimony collections. Across these projects, I explore how research and technology can take linguistic diversity, cultural knowledge and human experience seriously.",
+  "headline": "Language · Artificial Intelligence · Literature · Digital Scholarship | Researcher · Language Technology Builder · Founder · Writer",
+  "summary": "I am an interdisciplinary researcher and language-technology builder working across language, literature, artificial intelligence and digital scholarship. I hold a PhD in Romance Languages from the University of Alabama, where my doctoral research examined women's voices in contemporary Central African literature through the novels of Adrienne Yabouza. Alongside my academic work, I founded Murya, a Hausa speech technology initiative, and created Mapping Voices, an open atlas of oral-history and voice-testimony collections. My work brings linguistic knowledge, cultural context and human evaluation into the development and study of language technologies.",
   "location": "United States · Open to remote collaboration and international opportunities",
   "website": "adamu.tech",
   "websiteUrl": "https://adamu.tech",
@@ -71,7 +71,7 @@
   ],
   "experience": [
     {
-      "title": "Founder & Speech AI Researcher — Murya (part-time)",
+      "title": "Founder & Language Technology Lead — Murya (part-time)",
       "dates": "2024–Present",
       "featured": true,
       "summary": "Founded and lead the linguistic design and product direction of a Hausa-focused speech and language technology initiative.",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "title": "AI Linguistic Specialist — Independent / Contract",
+      "title": "Independent AI Language Evaluator — Project-based",
       "dates": "2023–Present",
       "featured": false,
       "summary": "Evaluate multilingual language-model outputs, particularly in low-resource African languages.",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "title": "Graduate Researcher & Teaching Fellow — University of Alabama",
+      "title": "Doctoral Researcher & Graduate Teaching Assistant — University of Alabama",
       "dates": "August 2021–December 2026",
       "featured": false,
       "summary": "Conducted doctoral research in Francophone African literature and taught French as Instructor of Record.",
