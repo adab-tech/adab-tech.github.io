@@ -108,3 +108,8 @@
   .cv-entry-line { display: block; }
   .cv-links a { min-height: 44px; }
 }
+
+.cv-document section { break-inside: auto; }
+.cv-document .cv-entry, .cv-document .cv-publications { break-inside: avoid-page; }
+.cv-document .cv-bullets { margin-bottom: .35rem; }
+.cv-document section > .cv-entry + .cv-entry { margin-top: .75rem; }
