@@ -17,7 +17,7 @@
   },
   "name": "Adamu Danjuma Abubakar",
   "headline": "Computational Linguist · Francophone Studies Scholar · Language Technology Builder · Founder of Murya",
-  "summary": "I am a computational linguist and scholar of French and Francophone Studies working across multilingual language technologies, literature and digital scholarship. I hold a PhD in Romance Languages from the University of Alabama, where my doctoral research examined women's voices in contemporary Central African literature through the novels of Adrienne Yabouza. Alongside my academic work, I founded Murya, a Hausa speech technology initiative, and created Mapping Voices, an open atlas of oral-history and voice-testimony collections. My work brings linguistic knowledge, cultural context and human evaluation into the development and study of language technologies.",
+  "summary": "I am a computational linguist and scholar of French and Francophone Studies working across multilingual language technologies, literature and digital scholarship. I earned a PhD in Romance Languages from the University of Alabama, where my doctoral research examined women's voices in contemporary Central African literature through the novels of Adrienne Yabouza. Alongside my academic work, I founded Murya, a Hausa speech technology initiative, and created Mapping Voices, an open atlas of oral-history and voice-testimony collections. My work brings linguistic knowledge, cultural context and human evaluation into the development and study of language technologies.",
   "location": "United States · Open to remote collaboration and international opportunities",
   "website": "adamu.tech",
   "websiteUrl": "https://adamu.tech",
@@ -271,6 +271,16 @@
           "href": ""
         }
       ]
+    },
+    {
+      "heading": "Featured university profile",
+      "items": [
+        {
+          "title": "Poet, Polyglot, Postgraduate: Adamu Abubakar’s Path to a PhD in BCAS",
+          "venue": "Featured profile, Barefield College of Arts & Sciences, The University of Alabama, December 1, 2026.",
+          "href": "https://barefield.ua.edu/2026/12/01/poet-polyglot-postgraduate-adamu-abubakars-path-to-a-phd-in-bcas/"
+        }
+      ]
     }
   ],
   "datasets": [
@@ -407,10 +417,10 @@
       "description": "Recognition and seed support for an AI and technology startup."
     },
     {
-      "title": "Pitch Your Thesis Award Competition",
+      "title": "Pitch Your Thesis Award — Second Edition",
       "organization": "Villa Albertine · Consulate General of France in Atlanta",
       "date": "2026",
-      "description": "Award recipient in the Villa Albertine-sponsored thesis competition."
+      "description": "Winner of the second edition of the Pitch Your Thesis competition, sponsored by Villa Albertine and the Consulate General of France in Atlanta."
     }
   ],
   "service": [
